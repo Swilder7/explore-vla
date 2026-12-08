@@ -6,8 +6,17 @@
   <title>EXPLORE | Never Stop Learning</title>
   <meta name="description" content="Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models. NeurIPS 2026, Shanghai Jiao Tong University.">
   <meta name="theme-color" content="#ffffff">
-  <link rel="stylesheet" href="style.css">
-  <script src="project.js" defer></script>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
+:root{--ink:#202a3b;--body:#4b5565;--muted:#7b8390;--blue:#365bc0;--line:#e5e8ed;--font:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:white;font:16px/1.75 var(--font);-webkit-font-smoothing:antialiased}h1,h2,p,figure{margin:0}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #7da0ee;outline-offset:6px}a:hover{color:var(--blue)}img{display:block;width:100%;max-width:100%;height:auto}h2{text-align:center;font-size:30px;line-height:1.25;font-weight:600;letter-spacing:-.035em;margin-bottom:27px}.paper-header{display:block;position:static;float:none;height:auto;text-align:center;max-width:1100px;padding:64px 24px 0;margin:auto}.venue{font-size:14px;font-weight:600;letter-spacing:.08em;color:var(--blue);margin-bottom:14px}h1{font-size:58px;line-height:1.15;font-weight:650;letter-spacing:-.05em}.subtitle{font-size:30px;line-height:1.35;font-weight:450;letter-spacing:-.035em;margin-top:12px}.authors{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 30px;font-size:18px;font-weight:500;color:var(--blue);margin-top:27px}.authors sup{font-size:12px;margin-left:2px}.institution{font-size:17px;margin-top:10px}.lab{font-size:14px;color:var(--body);margin-top:2px}.corresponding{font-size:12px;color:var(--muted);margin-top:6px}.resources{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}.resource{display:inline-flex;align-items:center;gap:8px;padding:7px 17px;min-height:41px;font-size:14px;font-weight:500;line-height:1.6;border:1px solid #dfe4eb;border-radius:100px}.resource.primary{background:var(--ink);border-color:var(--ink);color:white}.resource.primary:hover{background:#39475f}.resource svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.resource.pending{color:var(--muted);background:#fafbfc}.resource small{font-size:12px;font-weight:400;color:#858d99}.text-width{width:min(900px,calc(100% - 48px));margin:64px auto 0}.figure-width{width:min(1100px,calc(100% - 48px));margin:64px auto 0}.abstract p{font-size:17px;line-height:1.85;color:var(--body);text-align:justify}.figure-link{display:block;cursor:zoom-in}.figure-link img{border-radius:3px}figcaption{font-size:15px;line-height:1.7;color:var(--body);max-width:900px;text-align:center;margin:20px auto 0}figcaption strong{color:var(--ink);font-weight:600}.section-note{text-align:center;font-size:16px;color:var(--body);margin:-12px 0 24px}.table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:16px;line-height:1.6;border-top:2px solid #b8c0cc;border-bottom:2px solid #b8c0cc}th,td{padding:15px 22px}thead th{font-size:14px;font-weight:600;border-bottom:1px solid #b8c0cc;color:var(--body)}tbody th{font-weight:500}tbody tr+tr{border-top:1px solid var(--line)}td:nth-child(n+3),thead th:nth-child(n+3){text-align:center}.best{color:var(--blue);font-weight:650;background:#f5f7fd}.table-note{font-size:13px;color:var(--muted);margin-top:13px;line-height:1.7;text-align:center}.visualizations figure+figure{margin-top:47px}footer{margin:67px auto 0;border-top:1px solid var(--line);padding:25px 24px 30px;text-align:center;color:var(--muted);font-size:12px}
+
+@media(max-width:800px){.paper-header{padding-top:43px}h1{font-size:46px}.subtitle{font-size:26px}.figure-width{width:calc(100% - 36px)}.text-width{width:calc(100% - 44px)}.text-width,.figure-width{margin-top:52px}.abstract p{font-size:16px;text-align:left}h2{font-size:28px;margin-bottom:24px}figcaption{font-size:14px;margin-top:16px}th,td{padding:14px 16px}.visualizations figure+figure{margin-top:36px}}
+@media(max-width:480px){.paper-header{padding:36px 20px 0}.venue{font-size:14px;margin-bottom:12px}h1{font-size:38px;letter-spacing:-.05em}.subtitle{font-size:23px;margin-top:13px}.desktop-break{display:none}.authors{font-size:16px;gap:10px 23px;margin-top:23px}.institution{font-size:16px}.lab{font-size:14px;line-height:1.6;max-width:320px;margin:4px auto 0}.corresponding{font-size:12px;margin-top:7px}.resources{gap:7px;margin-top:20px}.resource{padding:7px 13px;font-size:14px;gap:5px}.resource small{font-size:12px}.text-width,.figure-width{margin-top:43px}h2{font-size:27px;margin-bottom:22px}.abstract p{line-height:1.8}.section-note{font-size:15px;margin-bottom:20px}.table-note{font-size:12px;text-align:left}table{font-size:14px}thead th{font-size:14px}th,td{padding:12px 13px}figcaption{font-size:14px;line-height:1.7}.visualizations figure+figure{margin-top:31px}footer{margin-top:45px;padding-bottom:24px}}
+.row-label{display:block;font-size:13px;color:var(--muted);margin-top:7px}.section-note{max-width:790px;margin-inline:auto}.citation-box{position:relative;border:1px solid var(--line);border-radius:7px;background:#f7f8fa}.citation-box pre{margin:0;padding:52px 24px 24px;overflow:auto;line-height:1.8;font-size:14px;color:#445063;tab-size:2}.citation-box code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.citation-box button{position:absolute;right:14px;top:12px;border:1px solid #d8dee8;border-radius:5px;background:white;color:var(--body);font:500 14px/1.4 var(--font);padding:5px 13px;cursor:pointer}.citation-box button:hover{border-color:var(--blue);color:var(--blue)}.citation-box button:focus-visible{outline:3px solid #7da0ee;outline-offset:3px}#copy-status{font-size:14px;color:var(--muted);margin-top:8px}#copy-status:empty{display:none}@media(max-width:480px){.citation-box pre{padding:48px 16px 18px}.row-label{font-size:12px}}
+
+  </style>
+  <meta name="project-page-version" content="2026-12-08-layout-fix">
 </head>
 <body>
   <main>
@@ -33,7 +42,7 @@
     <section class="overview figure-width" aria-labelledby="overview-title">
       <h2 id="overview-title">The EXPLORE Framework</h2>
       <figure>
-        <a class="figure-link" href="assets/figure_method.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-resolution EXPLORE overview"><img src="assets/figure_method.webp" width="1870" height="780" alt="EXPLORE framework: diverse action chunks, physics-grounded process rewards, best-chunk execution, and online policy updates."></a>
+        <a class="figure-link" href="assets/figure_method.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-resolution EXPLORE overview"><img style="display:block;width:100%;max-width:100%;height:auto" src="assets/figure_method.webp" width="1870" height="780" alt="EXPLORE framework: diverse action chunks, physics-grounded process rewards, best-chunk execution, and online policy updates."></a>
         <figcaption><strong>Learning at every decision step.</strong> EXPLORE combines exploitation and exploration to generate diverse action chunks, then ranks their simulated outcomes using physics-grounded process rewards. It executes the best chunk and updates the policy online with architecture-adaptive GRPO (A²-GRPO).</figcaption>
       </figure>
     </section>
@@ -55,11 +64,11 @@
     <section class="visualizations figure-width" aria-labelledby="visualizations-title">
       <h2 id="visualizations-title">Qualitative Results</h2>
       <figure>
-        <a class="figure-link" href="assets/figure_acg.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-resolution bimanual assembly comparison"><img src="assets/figure_acg.webp" width="1642" height="520" loading="lazy" alt="Bimanual assembly comparison: ACG baseline on the top row, EXPLORE on the bottom row."></a>
+        <a class="figure-link" href="assets/figure_acg.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-resolution bimanual assembly comparison"><img style="display:block;width:100%;max-width:100%;height:auto" src="assets/figure_acg.webp" width="1642" height="520" loading="lazy" alt="Bimanual assembly comparison: ACG baseline on the top row, EXPLORE on the bottom row."></a>
         <figcaption><strong>Coordinated bimanual assembly.</strong> Given “Assemble the three pieces to form a block,” EXPLORE coordinates both arms through alignment and assembly, while ACG fails to synchronize their movements.<span class="row-label">ACG baseline (top) · EXPLORE (bottom)</span></figcaption>
       </figure>
       <figure>
-        <a class="figure-link" href="assets/figure_univla.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-resolution block stacking comparison"><img src="assets/figure_univla.webp" width="1639" height="385" loading="lazy" alt="Block stacking comparison: UniVLA baseline on the top row, EXPLORE on the bottom row."></a>
+        <a class="figure-link" href="assets/figure_univla.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-resolution block stacking comparison"><img style="display:block;width:100%;max-width:100%;height:auto" src="assets/figure_univla.webp" width="1639" height="385" loading="lazy" alt="Block stacking comparison: UniVLA baseline on the top row, EXPLORE on the bottom row."></a>
         <figcaption><strong>Precise block stacking.</strong> Given “Stack the green block on the yellow block,” EXPLORE maintains object-center alignment during transfer and placement. UniVLA drifts during transfer but still proceeds with placement.<span class="row-label">UniVLA baseline (top) · EXPLORE (bottom)</span></figcaption>
       </figure>
     </section>
@@ -77,5 +86,39 @@
     </section>
   </main>
   <footer><p>EXPLORE · Shanghai Jiao Tong University</p></footer>
+  <script>
+// Add released public URLs here when ready.
+const projectLinks = { arxiv: null, github: null };
+for (const [key, url] of Object.entries(projectLinks)) {
+  if (!url) continue;
+  const placeholder = document.querySelector(`[data-resource="${key}"]`);
+  const link = document.createElement('a');
+  link.className = 'resource';
+  link.href = url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.textContent = key === 'arxiv' ? 'arXiv' : 'GitHub';
+  placeholder.replaceWith(link);
+}
+
+document.getElementById('copy-citation').addEventListener('click', async () => {
+  const button = document.getElementById('copy-citation');
+  const citation = document.getElementById('bibtex');
+  const status = document.getElementById('copy-status');
+  try {
+    await navigator.clipboard.writeText(citation.textContent);
+    button.textContent = 'Copied';
+    status.textContent = 'Citation copied.';
+  } catch {
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(citation);
+    selection.removeAllRanges();
+    selection.addRange(range);
+    status.textContent = 'Citation selected. Press Ctrl+C or ⌘C to copy.';
+  }
+});
+
+  </script>
 </body>
 </html>
