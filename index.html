@@ -30,7 +30,7 @@
       <p class="corresponding">* Corresponding author</p>
       <div class="resources" aria-label="Paper resources">
         <span class="resource pending" data-resource="arxiv">arXiv <small>Coming soon</small></span>
-        <span class="resource pending" data-resource="github">GitHub <small>Coming soon</small></span>
+        <a class="resource" data-resource="github" href="https://github.com/VISION-SJTU/EXPLORE" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </header>
 
@@ -88,7 +88,7 @@
   <footer><p>EXPLORE · Shanghai Jiao Tong University</p></footer>
   <script>
 // Add released public URLs here when ready.
-const projectLinks = { arxiv: null, github: null };
+const projectLinks = { arxiv: null, github: "https://github.com/VISION-SJTU/EXPLORE" };
 for (const [key, url] of Object.entries(projectLinks)) {
   if (!url) continue;
   const placeholder = document.querySelector(`[data-resource="${key}"]`);
