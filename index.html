@@ -29,7 +29,7 @@
       <p class="lab">MoE Key Lab of Artificial Intelligence, Institute of AI</p>
       <p class="corresponding">* Corresponding author</p>
       <div class="resources" aria-label="Paper resources">
-        <span class="resource pending" data-resource="arxiv">arXiv <small>Coming soon</small></span>
+        <a class="resource" data-resource="arxiv" href="https://arxiv.org/abs/2612.12304" target="_blank" rel="noopener noreferrer">arXiv</a>
         <a class="resource" data-resource="github" href="https://github.com/VISION-SJTU/EXPLORE" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </header>
@@ -80,7 +80,11 @@
                for Vision-Language-Action Models},
   author    = {Yi, Xinying and Jiang, Jingjing and Ma, Chao},
   booktitle = {NeurIPS},
-  year      = {2026}
+  year      = {2026},
+  eprint    = {2612.12304},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url       = {https://arxiv.org/abs/2612.12304}
 }</code></pre></div>
       <p id="copy-status" role="status"></p>
     </section>
@@ -88,7 +92,7 @@
   <footer><p>EXPLORE · Shanghai Jiao Tong University</p></footer>
   <script>
 // Add released public URLs here when ready.
-const projectLinks = { arxiv: null, github: "https://github.com/VISION-SJTU/EXPLORE" };
+const projectLinks = { arxiv: "https://arxiv.org/abs/2612.12304", github: "https://github.com/VISION-SJTU/EXPLORE" };
 for (const [key, url] of Object.entries(projectLinks)) {
   if (!url) continue;
   const placeholder = document.querySelector(`[data-resource="${key}"]`);
